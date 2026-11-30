@@ -22,7 +22,7 @@ This repository is a **support plane**, not an ecosystem-wide mutable status reg
 
 Each project remains authoritative for its own implementation, CI results, deployment state, tests, evidence, and project-specific status. A local contribution guide, security policy, support file, issue template, or PR template overrides the corresponding account-level default for that repository.
 
-`ndrorchestration/DGAF-Framework` remains authoritative only for DGAF/PDMAL governance, experiment authorization, and scientific-state claims. Reusing a DGAF pattern, workflow idea, terminology rule, or helper does not import DGAF evidence state into another project.
+[Agentic Governance Orchestrator (AGO)](https://github.com/ndrorchestration/Agentic-Governance-Orchestrator) remains authoritative only for AGO/PDMAL governance, experiment authorization, and scientific-state claims. Reusing an AGO pattern, workflow idea, terminology rule, or helper does not import AGO evidence state into another project.
 
 Account-level repository lifecycle, portfolio role, and disposition are maintained in `ndrorchestration/ndrorchestration` through `ecosystem/repository-lifecycle.json` and its human-readable lifecycle map. That classification is account-level only and does not override project-local implementation/evidence truth. Notion and other workspace records are coordination/projection surfaces rather than competing lifecycle authorities.
 
